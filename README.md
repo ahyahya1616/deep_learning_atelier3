@@ -29,7 +29,3 @@ This part focuses on training and generating text using GPT-2.
 - [Deep Learning Atelier 3 Repository](https://github.com/ahyahya1616/deep_learning_atelier3)
 - [Deep Learning Atelier 3 Documentation](https://ahyahya1616.github.io/deep_learning_atelier3/)
 - [Deep Learning Atelier 3 Blog](https://ahyahya1616.github.io/blog/deep-learning-atelier-3/)
-
----
-
-Feel free to explore the code and resources in this repository to learn more about deep learning techniques and applications.
